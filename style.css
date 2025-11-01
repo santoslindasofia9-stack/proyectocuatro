@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    position: relative; /* Añadido para posicionar el logo */
+}
+
+.header-logo {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 1000;
+}
+
+.small-logo {
+    width: 50px; /* Ajusta el tamaño de tu logo aquí */
+    height: auto;
+}
+
+.contenedor {
+    background-color: #c77dff;
+    display: flex;
+    width: 100px;
+    height: 100px;
+    align-items: center;
+    justify-content: center;
+}
+
+.sub-contenedor {
+    width: 600px;
+    border-radius: 10px;
+    background-color: #f8f9fa;
+    padding: 10px 20px;
+    box-shadow: 0px 5px 10px rgba(157, 78, 221, 0.5);
+    display: flex;
+    flex-direction: column;
+}
+
+.sub-contenedor .contenido {
+    background-color: #e2eafc;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 20px;
+    flex: auto;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.sub-contenedor .contenido .mensaje.little {
+    margin-right: 10px;
+    font-weight: bolder;
+}
+
+.sub-contenedor .actions {
+    background-color: #f72585;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    border-radius: 5px;
+}
+
+.sub-contenedor .actions .button {
+    border: none;
+    padding: 10px 15px;
+    min-width: 120px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.sub-contenedor .actions .btn-descargar {
+    background-color: #4895ef;
+    color: white;
+}
+
+.sub-contenedor .actions .btn-descargar:hover {
+    background-color: #3b7ad6;
+}
+
+.sub-contenedor .actions .btn-volver {
+    background-color: #e2eafc;
+    border: solid 1px #e5e6e4;
+    color: #333;
+}
+
+.sub-contenedor .actions .btn-volver:hover {
+    background-color: #d1d9e7;
+    border-color: #c0c0c0;
+}
+
+@media (max-width: 600px) {
+    .sub-contenedor {
+        width: 80%;
+        padding: 10px;
+    }
+    .sub-contenedor .actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .sub-contenedor .actions .button {
+        min-width: unset;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .sub-contenedor .actions .button:last-child {
+        margin-bottom: 0;
+    }
+}
+.nequi-logo {
+    max-width: 120px; 
+    height: auto; 
+}
